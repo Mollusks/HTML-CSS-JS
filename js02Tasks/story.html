@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Story Builder</title>
+</head>
+<body>
+    <h1 id="sentence1"></h1>
+    <p id="sentence2"></p>
+    
+    <script>
+        // Create your variables here
+        let character = "Dexter";
+        let place = "house";
+        let item = "evidence";
+        let action = "planted";
+        let getAway = "car";
+        
+        // Use + to concatenate (join strings together)
+        let firstSentence = character + " went inside the " + place + ".";
+        document.getElementById('sentence1').textContent = firstSentence;
+        
+        // Use template literals with ${}
+        let secondSentence = `He ${action} some ${item}. ${character} drove his ${getAway}.`;
+        document.getElementById('sentence2').textContent = secondSentence;
+    </script>
+</body>
+</html>
