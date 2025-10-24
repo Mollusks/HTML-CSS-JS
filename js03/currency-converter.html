@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Currency Converter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .converter {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        .amount {
+            font-size: 24px;
+            color: #667eea;
+            text-align: center;
+            margin: 20px 0;
+        }
+        .conversion {
+            font-size: 18px;
+            padding: 10px;
+            margin: 10px 0;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="converter">
+        <h1>Currency Converter</h1>
+        <div class="amount" id="usd"></div>
+        
+        <p class="conversion" id="euro"></p>
+        <p class="conversion" id="pound"></p>
+        <p class="conversion" id="yen"></p>
+        <p class="conversion" id="cad"></p>
+        <p class="conversion" id="franc"></p>
+        <p class="conversion" id="krona"></p>
+        <p class="conversion" id="złoty"></p>
+        <p class="conversion" id="rand"></p>
+        <p class="conversion" id="baht"></p>
+        <p class="conversion" id="forint"></p>
+        <p class="conversion" id="koruna"></p>
+        <p class="conversion" id="ruble"></p>
+        <p class="conversion" id="dirham"></p>
+    </div>
+    
+    <script>
+        // Starting amount in USD
+        let usdAmount = 100;
+        
+        // Conversion rates (as of example date)
+        let euroRate = 0.92;
+        let poundRate = 0.79;
+        let yenRate = 149.50;
+        let cadRate = 1.36;
+        let francRate = 0.8;
+        let kronaRate = 9.39;
+        let złotyRate = 3.64;
+        let randRate = 17.31;
+        let bahtRate = 32.78;
+        let forintRate = 335.7;
+        let korunaRate = 20.95;
+        let rubleRate = 81.43;
+        
+        // Display USD amount
+        document.getElementById('usd').textContent = `$ ${usdAmount.toFixed(2)} USD equals:`;
+        
+        // Convert to Euros
+        let euros = usdAmount * euroRate;
+        document.getElementById('euro').textContent = `€ ${euros.toFixed(2)} EUR`;
+        
+        // Convert to British Pounds
+        // Calculate and display here...
+        let poundSterling = usdAmount * poundRate;
+        document.getElementById('pound').textContent = `£ ${poundSterling.toFixed(2)} GBP`;
+        
+        // Convert to Japanese Yen
+        // Calculate and display here...
+        let yen = usdAmount * yenRate;
+        document.getElementById('yen').textContent = `¥ ${yen.toFixed(2)} JPY`;
+        
+        // Convert to Canadian Dollars
+        // Calculate and display here...
+        let cad = usdAmount * cadRate;
+        document.getElementById('cad').textContent = `$ ${cad.toFixed(2)} CAD`;
+
+        //custom currency
+        let franc = usdAmount * francRate
+        document.getElementById('franc').textContent = `₣ ${franc.toFixed(2)} CHF`;
+
+        let krona = usdAmount * kronaRate
+        document.getElementById('krona').textContent = `kr ${krona.toFixed(2)} SEK`;
+
+        let złoty = usdAmount * kronaRate
+        document.getElementById('złoty').textContent = `zł ${złoty.toFixed(2)} PLN`;
+
+        let rand = usdAmount * randRate
+        document.getElementById('rand').textContent = `R ${rand.toFixed(2)} ZAR`;
+
+        let baht = usdAmount * bahtRate
+        document.getElementById('baht').textContent = `฿ ${baht.toFixed(2)} THB`;
+
+        let forint = usdAmount * forintRate
+        document.getElementById('forint').textContent = `Ft ${forint.toFixed(2)} HUF`;
+
+        let koruna = usdAmount * korunaRate
+        document.getElementById('koruna').textContent = `Kč ${koruna.toFixed(2)} CZK`
+
+        let ruble = usdAmount * rubleRate
+        document.getElementById('ruble').textContent = `₽ ${ruble.toFixed(2)} RUB`
+
+        console.log('USD:', usdAmount);
+        console.log('EUR:', euros);
+        console.log('GBP:', poundSterling);
+        console.log('JPY:', yen);
+        console.log('CAD:', cad);
+        console.log('CHF:', franc);
+        console.log('SEK:', krona);
+        console.log('PLN:', złoty);
+        console.log('ZAR:', rand);
+        console.log('THB:', baht);
+        console.log('HUF:', forint);
+        console.log('CZK:', koruna);
+        console.log('RUB:', ruble);
+    </script>
+</body>
+</html>
